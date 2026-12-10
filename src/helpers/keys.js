@@ -1,3 +1,5 @@
+import { KEYBOARD_USAGE_BASE } from './index.js';
+
 export const keys = [
   {
     group: 'Modifier keys',
@@ -11,7 +13,7 @@ export const keys = [
       { key: 'right_shift', hex: 0xE5 },
       { key: 'right_option', hex: 0xE6 },
       { key: 'right_command', hex: 0xE7 },
-      { key: 'fn', hex: 0x0003 + 0xFF00000000 - 0x700000000 }
+      { key: 'fn', hex: 0xFF00000003 - KEYBOARD_USAGE_BASE }
     ]
   },
   {
@@ -124,19 +126,24 @@ export const keys = [
   {
     group: 'Media control keys',
     keys: [
-      { key: 'display_brightness_decrement', hex: 0xC00000070 - 0x700000000 },
-      { key: 'display_brightness_increment', hex: 0xC0000006F - 0x700000000 },
-      // @TODO: fix the media control keys below
-      // { key: 'mission_control', hex: 0xff0100000007 - 0x700000000 },
-      // { key: 'launchpad', hex: 0xff0100000006 - 0x700000000 },
-      // { key: 'illumination_decrement', hex: 0xff0100000008 },
-      // { key: 'illumination_increment', hex: 0xff0100000009 },
-      { key: 'rewind', hex: 0xC000000B4 - 0x700000000 },
-      { key: 'play_or_pause', hex: 0xC000000CD - 0x700000000 },
-      { key: 'fast_forward', hex: 0xC000000B3 - 0x700000000 },
-      { key: 'mute', hex: 0xC000000E2 - 0x700000000 },
-      { key: 'volume_decrement', hex: 0xC000000EA - 0x700000000 },
-      { key: 'volume_increment', hex: 0xC000000E9 - 0x700000000 }
+      { key: 'display_brightness_decrement', hex: 0xC00000070 - KEYBOARD_USAGE_BASE },
+      { key: 'display_brightness_increment', hex: 0xC0000006F - KEYBOARD_USAGE_BASE },
+      { key: 'mission_control', hex: 0xFF0100000010 - KEYBOARD_USAGE_BASE },
+      { key: 'spotlight', hex: 0xC00000221 - KEYBOARD_USAGE_BASE },
+      { key: 'launchpad', hex: 0xFF0100000004 - KEYBOARD_USAGE_BASE },
+      { key: 'illumination_toggle', hex: 0xFF00000007 - KEYBOARD_USAGE_BASE },
+      { key: 'illumination_decrement', hex: 0xFF00000009 - KEYBOARD_USAGE_BASE },
+      { key: 'illumination_increment', hex: 0xFF00000008 - KEYBOARD_USAGE_BASE },
+      { key: 'rewind', hex: 0xC000000B4 - KEYBOARD_USAGE_BASE },
+      { key: 'scan_previous_track', hex: 0xC000000B6 - KEYBOARD_USAGE_BASE },
+      { key: 'play_or_pause', hex: 0xC000000CD - KEYBOARD_USAGE_BASE },
+      { key: 'fast_forward', hex: 0xC000000B3 - KEYBOARD_USAGE_BASE },
+      { key: 'scan_next_track', hex: 0xC000000B5 - KEYBOARD_USAGE_BASE },
+      { key: 'mute', hex: 0xC000000E2 - KEYBOARD_USAGE_BASE },
+      { key: 'volume_decrement', hex: 0xC000000EA - KEYBOARD_USAGE_BASE },
+      { key: 'volume_increment', hex: 0xC000000E9 - KEYBOARD_USAGE_BASE },
+      { key: 'dictation (voice command)', hex: 0xC000000CF - KEYBOARD_USAGE_BASE },
+      { key: 'do_not_disturb', hex: 0x10000009B - KEYBOARD_USAGE_BASE }
     ]
   },
   {
