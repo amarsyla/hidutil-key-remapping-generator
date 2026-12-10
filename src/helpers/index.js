@@ -7,7 +7,9 @@ export const copyToClipboard = (str) => {
   document.body.removeChild(el);
 };
 
-export const keyToValueId = key => `0x${(0x700000000 + parseInt(key, 16)).toString(16).toUpperCase()}`;
+// Hex offset also used by keys.js
+export const KEYBOARD_USAGE_BASE = 0x700000000;
+export const keyToValueId = key => `0x${(KEYBOARD_USAGE_BASE + parseInt(key, 16)).toString(16).toUpperCase()}`;
 
 export const generateKeyMapsConfig = (keyMaps) => {
   const config = keyMaps
